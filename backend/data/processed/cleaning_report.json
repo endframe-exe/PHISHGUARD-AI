@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-11-28T17:40:31.234047+00:00",
+  "random_state": 42,
+  "url_pipeline": {
+    "cleaning": {
+      "initial_rows": 11430,
+      "after_missing_drop": 11430,
+      "after_valid_url_and_label": 11430,
+      "conflicting_label_urls_removed": 0,
+      "after_conflict_drop": 11430,
+      "duplicates_removed": 14,
+      "final_clean_rows": 11416,
+      "unique_domain_groups": 6634,
+      "class_distribution": {
+        "legitimate": 5715,
+        "phishing": 5701
+      }
+    },
+    "splitting": {
+      "split_sizes": {
+        "train": 8309,
+        "val": 1515,
+        "test": 1592
+      },
+      "class_distributions": {
+        "train": {
+          "phishing": 4308,
+          "legitimate": 4001
+        },
+        "val": {
+          "legitimate": 834,
+          "phishing": 681
+        },
+        "test": {
+          "legitimate": 880,
+          "phishing": 712
+        }
+      },
+      "leakage_checks": {
+        "exact_url_train_val_overlap": 0,
+        "exact_url_train_test_overlap": 0,
+        "exact_url_val_test_overlap": 0,
+        "domain_train_val_overlap": 0,
+        "domain_train_test_overlap": 0,
+        "domain_val_test_overlap": 0
+      }
+    }
+  },
+  "message_pipeline": {
+    "cleaning": {
+      "initial_rows": 5971,
+      "after_missing_drop": 5971,
+      "after_valid_text_and_label": 5971,
+      "conflicting_label_texts_removed": 34,
+      "after_conflict_drop": 5903,
+      "duplicates_removed": 106,
+      "final_clean_rows": 5797,
+      "class_distribution": {
+        "ham": 4834,
+        "phishing": 528,
+        "spam": 435
+      }
+    },
+    "splitting": {
+      "split_sizes": {
+        "train": 4057,
+        "val": 870,
+        "test": 870
+      },
+      "class_distributions": {
+        "train": {
+          "ham": 3382,
+          "phishing": 370,
+          "spam": 305
+        },
+        "val": {
+          "ham": 726,
+          "phishing": 79,
+          "spam": 65
+        },
+        "test": {
+          "ham": 726,
+          "phishing": 79,
+          "spam": 65
+        }
+      },
+      "leakage_checks": {
+        "text_train_val_overlap": 0,
+        "text_train_test_overlap": 0,
+        "text_val_test_overlap": 0
+      }
+    }
+  }
+}

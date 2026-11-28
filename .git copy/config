@@ -1,0 +1,22 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/ayush-lohia11108/Endframe.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
+[branch "feature/backend-url-analysis"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/feature/backend-url-analysis
+[branch "feat/threat-intelligence"]
+	vscode-merge-base = origin/feature/backend-url-analysis
+	remote = origin
+	merge = refs/heads/feat/threat-intelligence

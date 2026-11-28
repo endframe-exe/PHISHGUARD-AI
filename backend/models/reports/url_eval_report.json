@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-11-28T19:28:16.076814+00:00",
+  "model_name": "url_static_classifier",
+  "model_version": "url-classifier-v2",
+  "data_source": "processed_parquet",
+  "selection_criterion": "validation_f1 (tie-break: lowest validation_fpr, highest validation_accuracy)",
+  "selected_algorithm": "random_forest",
+  "split_sizes": {
+    "train": 8309,
+    "val": 1515,
+    "test": 1592
+  },
+  "feature_names": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "query_length",
+    "has_query",
+    "has_fragment",
+    "dot_count",
+    "hyphen_count",
+    "digit_count",
+    "slash_count",
+    "underscore_count",
+    "at_count",
+    "qm_count",
+    "eq_count",
+    "amp_count",
+    "percent_count",
+    "digit_ratio_url",
+    "digit_ratio_host",
+    "label_count",
+    "subdomain_count",
+    "is_ip",
+    "is_idn",
+    "has_punycode",
+    "has_suspicious_tld",
+    "url_entropy",
+    "hostname_entropy",
+    "path_entropy",
+    "is_http",
+    "path_depth",
+    "has_script_or_exec_ext",
+    "phish_hint_count",
+    "query_param_count",
+    "has_embedded_url_param",
+    "has_brand_impersonation",
+    "brand_signal_count"
+  ],
+  "validation_comparison": {
+    "logistic_regression": {
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "accuracy": 0.7848,
+      "precision": 0.7983,
+      "recall": 0.6975,
+      "f1": 0.7445,
+      "false_positive_rate": 0.1439,
+      "confusion_matrix": [
+        [
+          714,
+          120
+        ],
+        [
+          206,
+          475
+        ]
+      ],
+      "per_class": {
+        "legitimate": {
+          "precision": 0.7761,
+          "recall": 0.8561,
+          "f1": 0.8141,
+          "false_positive_rate": 0.3025,
+          "support": 834
+        },
+        "phishing": {
+          "precision": 0.7983,
+          "recall": 0.6975,
+          "f1": 0.7445,
+          "false_positive_rate": 0.1439,
+          "support": 681
+        }
+      },
+      "sample_count": 1515
+    },
+    "random_forest": {
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "accuracy": 0.8409,
+      "precision": 0.8595,
+      "recall": 0.7724,
+      "f1": 0.8136,
+      "false_positive_rate": 0.1031,
+      "confusion_matrix": [
+        [
+          748,
+          86
+        ],
+        [
+          155,
+          526
+        ]
+      ],
+      "per_class": {
+        "legitimate": {
+          "precision": 0.8283,
+          "recall": 0.8969,
+          "f1": 0.8613,
+          "false_positive_rate": 0.2276,
+          "support": 834
+        },
+        "phishing": {
+          "precision": 0.8595,
+          "recall": 0.7724,
+          "f1": 0.8136,
+          "false_positive_rate": 0.1031,
+          "support": 681
+        }
+      },
+      "sample_count": 1515
+    }
+  },
+  "test_evaluation": {
+    "labels": [
+      "legitimate",
+      "phishing"
+    ],
+    "accuracy": 0.8103,
+    "precision": 0.7871,
+    "recall": 0.7893,
+    "f1": 0.7882,
+    "false_positive_rate": 0.1727,
+    "confusion_matrix": [
+      [
+        728,
+        152
+      ],
+      [
+        150,
+        562
+      ]
+    ],
+    "per_class": {
+      "legitimate": {
+        "precision": 0.8292,
+        "recall": 0.8273,
+        "f1": 0.8282,
+        "false_positive_rate": 0.2107,
+        "support": 880
+      },
+      "phishing": {
+        "precision": 0.7871,
+        "recall": 0.7893,
+        "f1": 0.7882,
+        "false_positive_rate": 0.1727,
+        "support": 712
+      }
+    },
+    "sample_count": 1592
+  },
+  "artifact_path": "C:\\Users\\akhil\\AppData\\Local\\Temp\\pytest-of-akhil\\pytest-37\\test_train_url_model_compares_0\\url_baseline_v1.joblib",
+  "artifact_hash": "68f07a9504b3fcb7215790481625d582a7f2e3b7dfecdf569857c3adfb1191e7"
+}

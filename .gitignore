@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Test and linter caches
+.pytest_cache/
+.ruff_cache/
+
+# Frontend / build artifacts
+node_modules/
+dist/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

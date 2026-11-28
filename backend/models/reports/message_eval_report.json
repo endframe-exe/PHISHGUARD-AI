@@ -1,0 +1,184 @@
+{
+  "generated_at": "2026-11-28T17:48:21.464672+00:00",
+  "model_name": "message_hybrid_classifier",
+  "model_version": "message-hybrid-v2",
+  "selection_criterion": "validation_phishing_f1 (tie-break: validation_macro_f1, lowest phishing_fpr)",
+  "selected_algorithm": "logistic_regression",
+  "split_sizes": {
+    "train": 4057,
+    "val": 870,
+    "test": 870
+  },
+  "explainable_features": [
+    "urgency_detected",
+    "credential_request_detected",
+    "otp_request_detected",
+    "account_threat_detected",
+    "financial_manipulation_detected",
+    "has_embedded_url",
+    "embedded_url_count"
+  ],
+  "validation_comparison": {
+    "logistic_regression": {
+      "labels": [
+        "ham",
+        "spam",
+        "phishing"
+      ],
+      "accuracy": 0.9736,
+      "precision": 0.9227,
+      "recall": 0.9062,
+      "f1": 0.914,
+      "false_positive_rate": 0.0088,
+      "confusion_matrix": [
+        [
+          722,
+          2,
+          2
+        ],
+        [
+          8,
+          52,
+          5
+        ],
+        [
+          0,
+          6,
+          73
+        ]
+      ],
+      "per_class": {
+        "ham": {
+          "precision": 0.989,
+          "recall": 0.9945,
+          "f1": 0.9918,
+          "false_positive_rate": 0.0556,
+          "support": 726
+        },
+        "spam": {
+          "precision": 0.8667,
+          "recall": 0.8,
+          "f1": 0.832,
+          "false_positive_rate": 0.0099,
+          "support": 65
+        },
+        "phishing": {
+          "precision": 0.9125,
+          "recall": 0.9241,
+          "f1": 0.9182,
+          "false_positive_rate": 0.0088,
+          "support": 79
+        }
+      },
+      "sample_count": 870
+    },
+    "complement_nb": {
+      "labels": [
+        "ham",
+        "spam",
+        "phishing"
+      ],
+      "accuracy": 0.9598,
+      "precision": 0.887,
+      "recall": 0.854,
+      "f1": 0.8645,
+      "false_positive_rate": 0.0202,
+      "confusion_matrix": [
+        [
+          720,
+          1,
+          5
+        ],
+        [
+          12,
+          42,
+          11
+        ],
+        [
+          0,
+          6,
+          73
+        ]
+      ],
+      "per_class": {
+        "ham": {
+          "precision": 0.9836,
+          "recall": 0.9917,
+          "f1": 0.9877,
+          "false_positive_rate": 0.0833,
+          "support": 726
+        },
+        "spam": {
+          "precision": 0.8571,
+          "recall": 0.6462,
+          "f1": 0.7368,
+          "false_positive_rate": 0.0087,
+          "support": 65
+        },
+        "phishing": {
+          "precision": 0.8202,
+          "recall": 0.9241,
+          "f1": 0.869,
+          "false_positive_rate": 0.0202,
+          "support": 79
+        }
+      },
+      "sample_count": 870
+    }
+  },
+  "test_evaluation": {
+    "labels": [
+      "ham",
+      "spam",
+      "phishing"
+    ],
+    "accuracy": 0.9667,
+    "precision": 0.9267,
+    "recall": 0.8623,
+    "f1": 0.8901,
+    "false_positive_rate": 0.0076,
+    "confusion_matrix": [
+      [
+        725,
+        0,
+        1
+      ],
+      [
+        16,
+        44,
+        5
+      ],
+      [
+        1,
+        6,
+        72
+      ]
+    ],
+    "per_class": {
+      "ham": {
+        "precision": 0.9771,
+        "recall": 0.9986,
+        "f1": 0.9877,
+        "false_positive_rate": 0.1181,
+        "support": 726
+      },
+      "spam": {
+        "precision": 0.88,
+        "recall": 0.6769,
+        "f1": 0.7652,
+        "false_positive_rate": 0.0075,
+        "support": 65
+      },
+      "phishing": {
+        "precision": 0.9231,
+        "recall": 0.9114,
+        "f1": 0.9172,
+        "false_positive_rate": 0.0076,
+        "support": 79
+      }
+    },
+    "sample_count": 870
+  },
+  "artifact_path": "C:\\Users\\akhil\\Downloads\\Hackathon\\Endframe\\backend\\models\\artifacts\\message_classifier_v2.joblib",
+  "artifact_hash": "1a28081c8ad3665ab28a263a3e17c39cd6f929214ad36fa994368f617c77af68"
+}
